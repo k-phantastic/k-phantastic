@@ -38,7 +38,7 @@ Product Testing Analyst at Chevron, where I validate and trend lab data using st
 
 ## Tools
 
-**Analysis:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL%20(PostgreSQL)-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Excel](https://img.shields.io/badge/Excel%20(Power%20Query)-217346?style=flat-square) ![JMP](https://img.shields.io/badge/JMP-0067A6?style=flat-square)
+**Analysis:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL%20(PostgreSQL)-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Excel](https://img.shields.io/badge/Excel%20-217346?style=flat-square) ![JMP](https://img.shields.io/badge/JMP-0067A6?style=flat-square)
 
 **Visualization:** ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) ![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3&logoColor=white)
 
